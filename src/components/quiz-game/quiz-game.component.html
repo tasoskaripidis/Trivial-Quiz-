@@ -1,0 +1,45 @@
+<div class="game">
+  <h1>score:{{ score }}/{{ totalGames }}</h1>
+
+  <div *ngIf="totalGames > 0">
+    <p [style.color]="scorePercent! >= 65 ? 'green' : 'red'" class="percent">
+      <span>success rate:</span>{{ scorePercent }}%
+    </p>
+  </div>
+
+  @if(showCategories){
+  <div class="quiz">
+    <h2>categories</h2>
+    <ul>
+      <li
+        *ngFor="let categorie of uniqueCategories"
+        (click)="getQuestion(categorie)"
+      >
+        {{ categorie }}
+      </li>
+    </ul>
+  </div>
+  } @if(!showCategories){
+  <div div class="quiz">
+    <div class="quiz-game">
+      <h3 *ngIf="!showCategories && question">
+        {{ question.question }}
+      </h3>
+      <ul>
+        <ul>
+          <li
+            [class]="{
+              correct: correctAnswer === ans && isCorrect,
+              wrong: correctAnswer === ans && isCorrect === false
+            }"
+            (click)="chooseAnswer(ans)"
+            *ngFor="let ans of answersList"
+          >
+            {{ ans }}
+          </li>
+        </ul>
+      </ul>
+    </div>
+  </div>
+  }
+</div>

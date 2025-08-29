@@ -1,0 +1,238 @@
+.game {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("/old-pirate-ship-cabin-bed-window-sunset-illustration-ai-generated-288452002.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.quiz {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 350px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  color: white;
+  border: 7px solid rgb(112, 30, 30);
+  letter-spacing: 1px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffd700;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+}
+
+.percent {
+  text-align: center;
+  color: green;
+  font-size: 1.3rem;
+}
+
+.percent span {
+  color: #ffd700;
+  text-transform: capitalize;
+  font-size: 1.3rem;
+}
+
+h2 {
+  text-align: center;
+  text-transform: uppercase;
+  color: #ffd700;
+}
+.quiz li {
+  border-bottom: 1px solid transparent;
+  list-style-type: circle;
+  font-size: 1rem;
+  margin: 0.5rem;
+  transition: transform 0.2s, color 0.2s;
+  border-bottom: 1px solid transparent;
+}
+
+.quiz li:hover {
+  color: #ffd700;
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.6s ease;
+  border-bottom: 1px solid brown;
+}
+
+.quiz ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: left;
+  font-size: 1.2rem;
+}
+
+.quiz-game h3 {
+  color: #ffd700;
+  width: 300px;
+}
+
+.quiz-game li {
+  border-radius: 5px;
+}
+
+.quiz-game li:hover {
+  color: white;
+}
+
+.correct {
+  background-color: green;
+}
+
+.wrong {
+  background-color: red;
+}
+
+@media screen and (min-width: 650px) {
+  .quiz {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 550px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+    border-radius: 12px;
+    color: white;
+    border: 7px solid rgb(112, 30, 30);
+    letter-spacing: 1px;
+  }
+
+  .quiz li {
+    border-bottom: 1px solid transparent;
+    list-style-type: circle;
+    font-size: 1rem;
+    margin-left: 1.1rem;
+    transition: transform 0.2s, color 0.2s;
+    border-bottom: 1px solid transparent;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  .quiz li:hover {
+    color: #ffd700;
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.8s ease;
+    border-bottom: 1px solid brown;
+  }
+  .quiz-game li:hover {
+    color: white;
+  }
+  h1 {
+    text-align: center;
+    color: #ffd700;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  h3 {
+    text-align: center;
+    font-size: 1.4rem;
+  }
+
+  .percent {
+    text-align: center;
+    color: green;
+    font-size: 1.5rem;
+  }
+
+  .percent span {
+    color: #ffd700;
+    text-transform: capitalize;
+    font-size: 1.6rem;
+  }
+
+  .quiz-game h3 {
+    width: auto;
+  }
+}
+
+@media screen and (min-width: 950px) {
+  .quiz {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 750px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+    border-radius: 12px;
+    color: white;
+    border: 7px solid rgb(112, 30, 30);
+    letter-spacing: 1px;
+  }
+  .quiz li {
+    border-bottom: 1px solid transparent;
+    list-style-type: circle;
+    font-size: 1rem;
+    margin-left: 1.1rem;
+    transition: transform 0.2s, color 0.2s;
+    border-bottom: 1px solid transparent;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .quiz li:hover {
+    color: #ffd700;
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 1.2s ease;
+    border-bottom: 1px solid brown;
+  }
+  .quiz li {
+    border-bottom: 1px solid transparent;
+    list-style-type: circle;
+    font-size: 1rem;
+    margin-left: 1.3rem;
+    transition: transform 0.2s, color 0.2s;
+    border-bottom: 1px solid transparent;
+    font-size: 1.2rem;
+  }
+  .quiz-game li:hover {
+    color: white;
+  }
+  h1 {
+    text-align: center;
+    color: #ffd700;
+    text-transform: uppercase;
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  h3 {
+    text-align: center;
+    font-size: 1.7rem;
+  }
+
+  .percent {
+    text-align: center;
+    color: green;
+    font-size: 2rem;
+  }
+
+  .percent span {
+    color: #ffd700;
+    text-transform: capitalize;
+    font-size: 2rem;
+  }
+
+  .quiz-game h3 {
+    width: auto;
+  }
+}
